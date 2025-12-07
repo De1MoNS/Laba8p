@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить работу</title>
+</head>
+<body>
+    <h2>Add Job</h2>
+    <form method="post">
+        <label>Team Leader ID</label><br>
+        <input name="team_leader" type="number" required><br><br>
+
+        <label>Job Description</label><br>
+        <input name="job" required><br><br>
+
+        <label>Work Size (hours)</label><br>
+        <input name="work_size" type="number" required><br><br>
+
+        <label>Collaborators (IDs)</label><br>
+        <input name="collaborators"><br><br>
+
+        <label>Is Finished?</label><br>
+        <input type="checkbox" name="is_finished"><br><br>
+
+        <button type="submit">Add Job</button>
+    </form>
+</body>
+</html>
